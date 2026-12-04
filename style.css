@@ -84,7 +84,7 @@ code {
 .logo b { color: var(--text); font-size: 19px; letter-spacing: .03em; }
 .logo__s { display: none; }
 .chips { background: var(--bg-2); border-bottom: 1px solid var(--line); }
-.chips__in { display: flex; gap: 8px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; scrollbar-width: none; }
+.chips__in { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; padding-top: 10px; padding-bottom: 10px; scrollbar-width: none; }
 .chips__in::-webkit-scrollbar { display: none; }
 .chips a {
   flex: 0 0 auto;
